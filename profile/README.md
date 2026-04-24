@@ -2,7 +2,7 @@
 
 **Focused tools for developers who ship.**
 
-Arctide is a studio building premium digital products for indie developers. Claude Code routines. Codex agents. iOS component libraries. Downloadable, version-stamped, lifetime licensed. Every product runs in production here before it goes on sale.
+Arctide builds premium digital products for developers and founders. Downloadable, version-stamped, lifetime licensed. Every product runs in production before it goes on sale.
 
 Based in London. Single-seat lifetime licenses. 30-day refund on every product.
 
@@ -17,15 +17,15 @@ Eight production Claude Code Routines for indie developers. Scheduled, API, and 
 
 ## Coming soon
 
-- **ARC-CX-01** · Codex Agent Routines Starter Pack (Friday, June 12, 2026)
-- **ARC-02** · TBD, scoped from the ideas queue (Saturday, June 27, 2026)
-- **ARC-00** · Free Claude Code Config Starter (Saturday, June 27, 2026)
+- **ARC-CX-01** · Codex Agent Routines Starter Pack. Friday, June 12, 2026.
+- **ARC-02** · Scoped from the ideas queue. Saturday, June 27, 2026.
+- **ARC-00** · Free Claude Code Config Starter. Saturday, June 27, 2026.
 
 ## Guiding principles
 
-- Direct over clever.
 - Production-tested before paid.
 - Single-seat lifetime by default.
+- Direct over clever.
 
 ## Elsewhere
 
